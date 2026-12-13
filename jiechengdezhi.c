@@ -9,6 +9,6 @@ int main()
     {
       result *= i;
     }
-  printf("%d的阶乘为：%d",n,result);
+  printf("%d的阶乘为：%lld\n",n,result);
   return 0;  
 }
