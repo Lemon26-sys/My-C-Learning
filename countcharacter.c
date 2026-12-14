@@ -4,9 +4,9 @@ int main()
   char ch;
   int letters = 0,space = 0,digit = 0,others = 0;
   printf("Please input some character: ");
-  while ((ch = gatchar())!='\n')
+  while ((ch = getchar())!='\n')
   {
-    for ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z'))
+    if ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z'))
       letters++;
     else if (ch == ' ')
       space++;
@@ -15,6 +15,6 @@ int main()
     else 
       others++;
   }
-  printf("letters:%d\nspace:%d\ndigit:%d\nothers:%d\n",letters,space,digit,others)
+  printf("letters:%d\nspace:%d\ndigit:%d\nothers:%d\n",letters,space,digit,others);
   return 0;
 }
